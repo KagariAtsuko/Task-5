@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Skill Exams</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1 id="page-title">Tech Skill Exams</h1>
+  </header>
+
+  <main class="page-wrap">
+    <section id="exam-list-view" class="view active">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="java">Java</button>
+        <button class="filter-btn" data-filter="python">Python</button>
+        <button class="filter-btn" data-filter="cpp">C++</button>
+      </div>
+      <div id="exam-grid" class="exam-grid"></div>
+    </section>
+
+    <section id="exam-view" class="view">
+      <div class="exam-card">
+        <div class="exam-head">
+          <span id="question-counter">Question 1 / 10</span>
+          <span id="question-progress">10%</span>
+        </div>
+
+        <div class="progress-track">
+          <div id="progress-bar" class="progress-fill"></div>
+        </div>
+
+        <h2 id="question-text" class="question-text"></h2>
+
+        <div id="question-options" class="options"></div>
+
+        <div class="exam-actions">
+          <button id="prev-btn" class="nav-btn secondary">Previous</button>
+          <button id="next-btn" class="nav-btn primary">Next</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="result-view" class="view">
+      <div class="result-card">
+        <h2>Exam Completed!</h2>
+        <p id="score-text" class="result-line"></p>
+        <p id="percent-text" class="result-line"></p>
+        <div class="result-actions">
+          <button id="review-btn" class="nav-btn primary">Review Exam</button>
+          <button id="back-btn" class="nav-btn secondary">Back To Exams</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="review-view" class="view">
+      <div class="review-card">
+        <div class="review-head">
+          <h2 id="review-title">Review</h2>
+          <p id="review-summary"></p>
+        </div>
+        <div id="review-list" class="review-list"></div>
+        <div class="review-actions">
+          <button id="retake-btn" class="nav-btn primary">Retake Exam</button>
+          <button id="review-back-btn" class="nav-btn secondary">Back To Exams</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
